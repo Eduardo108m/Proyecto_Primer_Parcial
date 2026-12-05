@@ -1,3 +1,4 @@
+const path = require('path');
 const express = require('express');
 const { ErrorValidacion } = require('./errores');
 const { validarNombre, validarStock, validarUmbral } = require('./producto');
@@ -8,6 +9,7 @@ function createApp() {
   let siguienteId = 1;
 
   app.use(express.json({ limit: '10kb' }));
+  app.use(express.static(path.join(__dirname, 'public')));
 
   app.get('/health', (req, res) => res.json({
     estado: 'ok', revision: process.env.BUILD_SHA || 'local',

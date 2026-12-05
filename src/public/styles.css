@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; background: #f4f6f8; color: #1f2937; margin: 0; padding: 2rem; }
+.contenedor { max-width: 680px; margin: 0 auto; }
+.tarjeta { background: #fff; padding: 1rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.1); display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+input, button { padding: .5rem .75rem; border: 1px solid #d1d5db; border-radius: 6px; font-size: 1rem; }
+button { background: #2563eb; color: #fff; border: none; cursor: pointer; }
+.mensaje { min-height: 1.25rem; color: #b91c1c; font-weight: 500; }
+.lista { list-style: none; padding: 0; }
+.lista li { background: #fff; padding: .75rem 1rem; border-radius: 6px; margin-bottom: .5rem; display: flex; justify-content: space-between; box-shadow: 0 1px 2px rgba(0,0,0,.05); }

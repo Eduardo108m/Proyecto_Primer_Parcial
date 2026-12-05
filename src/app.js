@@ -9,7 +9,7 @@ function createApp() {
   let siguienteId = 1;
 
   app.use(express.json({ limit: '10kb' }));
-  app.use(express.static(path.join(__dirname, 'public')));
+  app.use(express.static(path.join(process.cwd(), 'src', 'public')));
 
   app.get('/health', (req, res) => res.json({
     estado: 'ok', revision: process.env.BUILD_SHA || 'local',
